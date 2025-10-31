@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Study Assistant</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      body {
+        background: linear-gradient(135deg, #eef2ff, #f9fafb);
+        font-family: 'Inter', sans-serif;
+      }
+      button {
+        transition: transform 0.15s ease, background-color 0.2s ease;
+      }
+      button:hover {
+        transform: translateY(-3px) scale(1.03);
+      }
+      textarea {
+        transition: all 0.2s ease-in-out;
+      }
+      textarea:focus {
+        transform: scale(1.01);
+      }
+    </style>
+  </head>
+
+  <body class="flex items-center justify-center min-h-screen px-4">
+    <div class="w-full max-w-2xl bg-white/90 backdrop-blur-md p-8 rounded-2xl shadow-xl border border-gray-100">
+      <h1 class="text-3xl font-bold text-center mb-3 text-indigo-600">🎓 Smart Study Assistant</h1>
+      <p class="text-center text-gray-500 mb-6">Your AI-powered learning companion</p>
+
+      <textarea
+        id="inputText"
+        class="w-full p-3 border border-gray-300 rounded-lg focus:ring focus:ring-indigo-200 outline-none"
+        placeholder="Paste your topic or paragraph here..."
+        rows="7"
+      ></textarea>
+
+      <div class="flex justify-center gap-4 mt-6">
+        <button id="summarizeBtn" class="bg-indigo-500 text-white px-6 py-2.5 rounded-lg hover:bg-indigo-600 shadow-md">
+             Crack the Concept
+        </button>
+
+        <button id="analogyBtn" class="bg-green-500 text-white px-6 py-2.5 rounded-lg hover:bg-green-600 shadow-md">
+             Make It Relatable
+        </button>
+      </div>
+
+      <div class="mt-8">
+        <h2 class="text-xl font-semibold mb-2 text-gray-700">📝 Output:</h2>
+        <div id="output" class="p-4 bg-gray-50 border rounded-lg min-h-[100px] text-gray-700">
+          Your result will appear here...
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

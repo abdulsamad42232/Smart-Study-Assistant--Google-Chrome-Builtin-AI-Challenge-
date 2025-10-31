@@ -2,7 +2,7 @@ const summarizeBtn = document.getElementById("summarizeBtn");
 const analogyBtn = document.getElementById("analogyBtn");
 const output = document.getElementById("output");
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "/api";
 
 // 🧾 Handle Summarization
 summarizeBtn.addEventListener("click", async () => {
